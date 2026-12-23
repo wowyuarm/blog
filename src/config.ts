@@ -1,7 +1,7 @@
 export const SITE = {
   website: "https://yuangwu.com", // replace this with your deployed domain
   author: "yuAng",
-  profile: "",
+  profile: "https://github.com/wowyuarm",
   desc: "Personal blog of yuAng for sharing ideas, thoughts and experiences.",
   title: "YuCreate",
   ogImage: "yucreate-og.jpg",
@@ -20,5 +20,5 @@ export const SITE = {
   dynamicOgImage: true,
   dir: "ltr", // "rtl" | "auto"
   lang: "en", // html lang code. Set this empty and default will be "en"
-  timezone: "Asia/Bangkok", // Default global timezone (IANA format) https://en.wikipedia.org/wiki/List_of_tz_database_time_zones
+  timezone: "Asia/Shanghai", // Default global timezone (IANA format) https://en.wikipedia.org/wiki/List_of_tz_database_time_zones
 } as const;
